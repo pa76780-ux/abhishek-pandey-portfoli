@@ -39,3 +39,35 @@
 
 /* Biology subject card */
 .biology .biology-symbol{font-family:var(--sans);font-size:64px;line-height:1;height:90px;display:flex;align-items:center;filter:drop-shadow(0 0 12px rgba(166,240,211,.22))}
+
+
+/* Final layout and science-illustration corrections */
+.subject-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.subject{min-width:0;min-height:350px}
+.dna-helix{width:205px;left:12%;filter:drop-shadow(0 0 12px rgba(85,214,189,.32))}
+.dna-strand{stroke-width:7;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;animation:dna-flow 8s linear infinite}
+.dna-rungs line{stroke-width:3.2;opacity:.9;animation:rung-pulse 2.2s ease-in-out infinite alternate}
+.dna-rungs line:nth-child(2n){stroke:#ffad9d;animation-delay:-1.1s}
+.biology .biology-symbol{font-size:0;position:relative;width:90px;height:90px;display:flex;align-items:center}
+.biology .biology-symbol:before{content:"";display:block;width:52px;height:72px;margin-left:15px;border-left:5px solid var(--mint);border-right:5px solid var(--coral);border-radius:50%;transform:rotate(8deg);background:repeating-linear-gradient(0deg,transparent 0 10px,rgba(216,255,241,.9) 10px 13px,transparent 13px 20px);filter:drop-shadow(0 0 9px rgba(166,240,211,.3))}
+@media(max-width:1100px){.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dna-helix{width:135px;left:10%}}
+
+
+/* Mobile hero layout fix: keep the science illustration clear of the copy and stats */
+@media (max-width:650px){
+  .hero{min-height:1000px;padding-bottom:125px;}
+  .hero-copy{z-index:2;}
+  .hero-art.science-mix{
+    top:auto;bottom:105px;right:0;width:94%;height:245px;min-height:245px;
+    opacity:.34;z-index:1;overflow:hidden;
+  }
+  .science-mix:before{inset:10% 8%;}
+  .dna-helix{left:13%;top:5%;width:92px;height:88%;}
+  .chem-network{right:7%;top:18%;width:43%;height:55%;}
+  .math-plane{inset:10% 5%;background-size:22px 22px;}
+  .science-mix .float-label{font-size:6px;padding:5px 6px;letter-spacing:.07em;}
+  .science-mix .label-a{top:3%;right:2%;}
+  .science-mix .label-b{left:1%;bottom:3%;}
+  .science-mix .label-c{right:1%;bottom:3%;}
+}
