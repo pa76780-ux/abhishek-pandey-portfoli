@@ -13,24 +13,29 @@
 @media(max-width:900px){.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.hero-sub{font-size:25px}.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+/* Balanced Biology + Chemistry + Mathematics hero illustration */
+.hero-art.science-mix{right:4%;top:13%;width:46vw;height:70vh;max-width:700px;max-height:700px;min-height:420px;overflow:visible;pointer-events:none}
+.science-mix:before{content:"";position:absolute;inset:12% 8%;border:1px solid rgba(166,240,211,.18);border-radius:50%;transform:rotate(-18deg);box-shadow:0 0 55px rgba(85,214,189,.08),inset 0 0 50px rgba(85,214,189,.04);animation:science-orbit 28s linear infinite}
+.math-plane{position:absolute;inset:8% 3%;border:1px solid rgba(166,240,211,.17);background-image:linear-gradient(rgba(166,240,211,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(166,240,211,.12) 1px,transparent 1px);background-size:34px 34px;transform:perspective(600px) rotateX(57deg) rotateZ(-17deg) scale(.92);mask-image:radial-gradient(ellipse,#000 28%,transparent 74%);animation:math-drift 12s ease-in-out infinite alternate}
+.math-plane span{position:absolute;color:var(--mint);font:clamp(15px,2vw,25px) var(--mono);text-shadow:0 0 16px rgba(166,240,211,.6);animation:math-float 5s ease-in-out infinite alternate}
+.math-plane span:nth-child(1){left:12%;top:18%}.math-plane span:nth-child(2){right:12%;top:24%;animation-delay:-1.5s}.math-plane span:nth-child(3){left:36%;bottom:18%;animation-delay:-2.5s}.math-plane span:nth-child(4){right:22%;bottom:12%;animation-delay:-3s}.math-plane span:nth-child(5){left:8%;bottom:38%;animation-delay:-.8s}
+/* Recognisable DNA double helix: two continuous twisting rails and visible base-pair rungs */
+.dna-helix{position:absolute;left:15%;top:9%;width:190px;height:82%;overflow:visible;filter:drop-shadow(0 0 10px rgba(85,214,189,.25));animation:dna-float 7s ease-in-out infinite alternate}
+.dna-strand{fill:none;stroke-width:7;stroke-linecap:round;stroke-dasharray:12 7;animation:dna-flow 9s linear infinite}
+.strand-a{stroke:var(--mint)}.strand-b{stroke:var(--coral);animation-direction:reverse}
+.dna-rungs line{stroke:#d8fff1;stroke-width:3.5;stroke-linecap:round;opacity:.85;transform-box:fill-box;transform-origin:center;animation:rung-pulse 2.2s ease-in-out infinite alternate}
+.dna-rungs line:nth-child(2n){animation-delay:-1.1s;stroke:#ffad9d}
+.chem-network{position:absolute;right:7%;top:23%;width:48%;height:50%;animation:chem-drift 9s ease-in-out infinite alternate}
+.chem-network b{position:absolute;height:3px;width:34%;background:linear-gradient(90deg,rgba(166,240,211,.95),rgba(255,128,109,.9));transform-origin:left center;box-shadow:0 0 10px rgba(166,240,211,.5)}
+.chem-network b:nth-child(1){left:18%;top:22%;transform:rotate(25deg)}.chem-network b:nth-child(2){left:48%;top:35%;transform:rotate(115deg)}.chem-network b:nth-child(3){left:48%;top:35%;transform:rotate(-35deg)}.chem-network b:nth-child(4){left:18%;top:22%;transform:rotate(90deg)}.chem-network b:nth-child(5){left:48%;top:35%;transform:rotate(5deg)}.chem-network b:nth-child(6){left:18%;top:22%;transform:rotate(-35deg)}
+.chem-network i{position:absolute;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#eafff7,var(--teal) 55%,#176b68);border:1px solid rgba(220,255,242,.85);box-shadow:0 0 22px rgba(85,214,189,.7);animation:atom-glow 2.8s ease-in-out infinite alternate}.chem-network i:nth-of-type(1){left:14%;top:17%}.chem-network i:nth-of-type(2){left:44%;top:30%;background:radial-gradient(circle at 30% 30%,#fff0e8,var(--coral) 60%,#8a3d38);animation-delay:-1s}.chem-network i:nth-of-type(3){left:74%;top:17%}.chem-network i:nth-of-type(4){left:44%;top:62%;animation-delay:-1.7s}.chem-network i:nth-of-type(5){left:14%;top:62%;background:radial-gradient(circle at 30% 30%,#fff0e8,var(--coral) 60%,#8a3d38)}.chem-network i:nth-of-type(6){left:74%;top:62%;animation-delay:-.7s}
+.science-mix .float-label{z-index:3;white-space:nowrap}.science-mix .label-a{top:5%;right:0}.science-mix .label-b{left:0;bottom:14%}.science-mix .label-c{right:0;bottom:3%}
+.job-info .org{display:block;margin:9px 0 7px;color:var(--coral);font:600 10px var(--mono);letter-spacing:.1em;line-height:1.6}
+.job-info .job-detail{display:block;margin:0;color:#a6bbb4;font-size:12px;line-height:1.6}
+@keyframes science-orbit{to{transform:rotate(342deg)}}@keyframes math-drift{to{transform:perspective(600px) rotateX(57deg) rotateZ(-10deg) scale(1)}}@keyframes math-float{to{transform:translateY(-10px);opacity:.55}}@keyframes dna-flow{to{stroke-dashoffset:-190}}@keyframes dna-float{to{transform:translateY(-9px) rotate(2deg)}}@keyframes rung-pulse{to{opacity:.35;stroke-width:2}}@keyframes chem-drift{to{transform:translate3d(8px,-12px,0) rotate(8deg)}}@keyframes atom-glow{to{transform:scale(1.25);filter:brightness(1.35)}}
+@media(max-width:900px){.hero-art.science-mix{right:-5%;width:53vw;opacity:.9}.dna-helix{left:13%;width:155px}}
+@media(max-width:650px){.hero-art.science-mix{top:420px;right:-12%;width:100%;height:390px;min-height:390px;opacity:.8}.science-mix .float-label{font-size:7px;padding:6px 7px}.dna-helix{left:12%;top:8%;width:120px;height:82%}.chem-network{right:5%;width:48%;height:48%}.math-plane{background-size:25px 25px}}
+@media(prefers-reduced-motion:reduce){.science-mix:before,.math-plane,.math-plane span,.dna-strand,.dna-helix,.dna-rungs line,.chem-network,.chem-network i{animation:none!important}}
 
-/* Balanced biology + chemistry + mathematics hero visual */
-.science-mix{isolation:isolate;overflow:visible}
-.science-mix:before{content:"";position:absolute;inset:12% 5%;border:1px solid rgba(166,240,211,.12);border-radius:50%;transform:rotate(-18deg);box-shadow:0 0 70px rgba(85,214,189,.08);animation:mixPulse 7s ease-in-out infinite}
-.math-plane{position:absolute;inset:8% 2%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);place-items:center;border:1px solid rgba(166,240,211,.14);transform:rotate(-12deg);opacity:.55;background-image:linear-gradient(rgba(166,240,211,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(166,240,211,.12) 1px,transparent 1px);background-size:42px 42px;mask-image:radial-gradient(ellipse,#000 20%,transparent 75%)}
-.math-plane span{font:italic 22px Georgia,serif;color:var(--mint);text-shadow:0 0 16px rgba(85,214,189,.5);animation:mathFloat 5s ease-in-out infinite}.math-plane span:nth-child(even){animation-delay:-2.5s;color:#ff9a88}
-.dna-helix{position:absolute;left:37%;top:9%;height:82%;width:26%;display:flex;flex-direction:column;justify-content:space-around;align-items:center;transform:rotate(12deg);filter:drop-shadow(0 0 10px rgba(85,214,189,.35))}
-.dna-helix i{height:3px;width:100%;display:block;position:relative;background:linear-gradient(90deg,var(--mint),rgba(255,128,109,.9));border-radius:4px;animation:dnaTwist 3.6s ease-in-out infinite;transform:scaleX(.45)}
-.dna-helix i:nth-child(3n){animation-delay:-1.2s}.dna-helix i:nth-child(3n + 1){animation-delay:-2.4s}
-.dna-helix:before,.dna-helix:after{content:"";position:absolute;top:0;bottom:0;width:3px;border-radius:50%;background:linear-gradient(180deg,transparent,var(--mint),#ff806d,var(--mint),transparent);opacity:.8}.dna-helix:before{left:0}.dna-helix:after{right:0}
-.chem-network{position:absolute;inset:18% 8%;pointer-events:none}
-.chem-network b{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--mint);box-shadow:0 0 20px var(--mint);left:20%;top:30%}
-.chem-network b:nth-child(2){left:72%;top:18%;background:#ff806d;box-shadow:0 0 20px #ff806d}.chem-network b:nth-child(3){left:78%;top:72%}.chem-network b:nth-child(4){left:25%;top:78%;background:#ff806d}.chem-network b:nth-child(5){left:50%;top:48%;width:17px;height:17px}.chem-network b:nth-child(6){left:8%;top:55%;width:8px;height:8px}
-.chem-network i{position:absolute;height:1px;width:34%;background:linear-gradient(90deg,transparent,rgba(166,240,211,.75),transparent);transform-origin:left center;left:23%;top:34%;transform:rotate(-12deg)}
-.chem-network i:nth-of-type(2){left:51%;top:51%;transform:rotate(-32deg)}.chem-network i:nth-of-type(3){left:51%;top:51%;transform:rotate(48deg)}.chem-network i:nth-of-type(4){left:26%;top:79%;transform:rotate(-28deg)}.chem-network i:nth-of-type(5){left:10%;top:56%;transform:rotate(-25deg)}.chem-network i:nth-of-type(6){left:25%;top:34%;transform:rotate(55deg)}
-.science-mix .label-a{top:4%;right:0}.science-mix .label-b{bottom:8%;left:0}.science-mix .label-c{bottom:2%;right:4%}
-@keyframes dnaTwist{0%,100%{transform:scaleX(.35)}50%{transform:scaleX(1)}}
-@keyframes mathFloat{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(-8px);opacity:1}}
-@keyframes mixPulse{0%,100%{opacity:.45;transform:rotate(-18deg) scale(.98)}50%{opacity:1;transform:rotate(-12deg) scale(1.02)}}
-@media(max-width:650px){.science-mix{top:440px;right:-15%;width:100%;height:390px;opacity:.58}.science-mix .float-label{font-size:7px;padding:6px 7px}.science-mix .label-c{bottom:0}}
-@media(prefers-reduced-motion:reduce){.science-mix:before,.dna-helix i,.math-plane span{animation:none!important}}
+/* Biology subject card */
+.biology .biology-symbol{font-family:var(--sans);font-size:64px;line-height:1;height:90px;display:flex;align-items:center;filter:drop-shadow(0 0 12px rgba(166,240,211,.22))}
