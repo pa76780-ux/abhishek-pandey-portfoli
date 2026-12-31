@@ -3,3 +3,12 @@
 @media(max-width:650px){.topbar{height:66px;padding:0 20px}.topbar nav{display:none}.hero{min-height:900px;height:auto;padding:130px 24px 100px;align-items:flex-start}.hero-copy{width:100%;max-width:none}.hero h1{font-size:clamp(58px,15vw,86px)}.hero-art{width:100%;height:420px;top:410px;right:-18%;opacity:.48}.hero-stats{gap:23px;margin-top:45px}.hero-foot{left:24px;right:24px;font-size:7px;gap:8px}.hero-foot span:nth-child(2){display:none}.section{padding:75px 24px}.section-head{font-size:8px;gap:12px}.profile-grid,.education-grid,.impact-grid{grid-template-columns:1fr;gap:50px}.portrait-frame{max-width:410px;margin:0 auto}.profile-copy h2,.section-title-row h2,.expertise>h2,.education h2,.impact h2{font-size:53px}.section-title-row{display:block;padding-top:35px}.section-title-row p{margin-top:22px}.job{grid-template-columns:1fr 16px 1fr;gap:10px;padding:25px 0}.job-date{grid-column:1;grid-row:1;white-space:normal;font-size:9px;line-height:1.5}.job-dot{grid-column:2;grid-row:1}.job-info{grid-column:3;grid-row:1;min-width:0}.job-info h3{font-size:18px}.org{font-size:8px;line-height:1.6}.job-info p:last-child{font-size:11px}.job-dot:after{bottom:-120px}.subject-grid{grid-template-columns:1fr 1fr;gap:8px}.subject{min-height:330px;padding:17px 14px}.subject h3{font-size:19px}.subject p{font-size:11px}.subject-foot{left:14px;font-size:7px;max-width:90%}.degrees div{grid-template-columns:30px 1fr}.degrees small{grid-column:2}.contact-center{padding:55px 0 75px}.contact h2{font-size:65px}footer{flex-wrap:wrap;gap:18px}footer>span{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.is-visible{opacity:1;transform:translateY(0)}
+
+/* Portfolio refinements: clearer identity and five teaching specialisms */
+.hero-sub{font-size:clamp(25px,2.4vw,32px);font-weight:700;letter-spacing:-.025em;margin-top:34px}
+.subject-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.subject{min-height:365px}
+.biology .science-symbol{color:var(--mint)}
+@media(max-width:1100px){.subject-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.hero-sub{font-size:25px}.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
