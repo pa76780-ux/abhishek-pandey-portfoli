@@ -71,3 +71,54 @@
   .science-mix .label-b{left:1%;bottom:3%;}
   .science-mix .label-c{right:1%;bottom:3%;}
 }
+
+/* Definitive mobile hero separation: illustration below all hero copy */
+@media screen and (max-width: 650px) {
+  .hero {
+    height: auto !important;
+    min-height: 1180px !important;
+    max-height: none !important;
+    padding-top: 130px !important;
+    padding-bottom: 300px !important;
+    align-items: flex-start !important;
+  }
+  .hero-copy {
+    position: relative !important;
+    z-index: 5 !important;
+    width: 100% !important;
+  }
+  .hero-art.science-mix {
+    position: absolute !important;
+    top: auto !important;
+    bottom: 100px !important;
+    left: 5% !important;
+    right: auto !important;
+    width: 90% !important;
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    opacity: .23 !important;
+    overflow: hidden !important;
+    z-index: 1 !important;
+    transform: none !important;
+  }
+  .science-mix .float-label { display: none !important; }
+  .dna-helix {
+    left: 12% !important;
+    top: 2% !important;
+    width: 82px !important;
+    height: 96% !important;
+  }
+  .chem-network {
+    right: 5% !important;
+    top: 18% !important;
+    width: 42% !important;
+    height: 62% !important;
+  }
+  .math-plane {
+    inset: 8% 4% !important;
+    background-size: 20px 20px !important;
+  }
+  .science-mix:before { inset: 8% 5% !important; }
+  .hero-foot { z-index: 6 !important; }
+}
